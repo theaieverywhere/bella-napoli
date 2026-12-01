@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Napoli — Trattoria &amp; Pizzeria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#">🍕 Bella <span>Napoli</span></a>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#specials">Specials</a>
+        <a href="#visit">Visit us</a>
+        <a href="#visit" class="nav-cta">Book a table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="kicker">Family-run since 1987</p>
+      <h1>Napoli on your plate,<br />wood fire in our oven.</h1>
+      <p>Hand-stretched pizza, fresh pasta and Nonna Lucia's recipes —
+         in the heart of the Old Town.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">See the menu</a>
+        <a href="#visit" class="btn btn-ghost">Reserve: 044 555 12 34</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════ MENU ══════════════ -->
+  <section id="menu" class="section">
+    <h2>Il Menu</h2>
+    <p class="section-sub">Everything made fresh daily. Gluten-free pizza base available (+3.—).</p>
+    <div class="menu-grid">
+      <div class="menu-cat">
+        <h3>🫒 Antipasti</h3>
+        <div class="dish"><span>Bruschetta al pomodoro</span><em>9.50</em></div>
+        <div class="dish"><span>Burrata with Parma ham</span><em>16.50</em></div>
+        <div class="dish"><span>Carpaccio di manzo</span><em>18.—</em></div>
+      </div>
+      <div class="menu-cat">
+        <h3>🍕 Pizza <small>(wood-fired)</small></h3>
+        <div class="dish"><span>Margherita D.O.P.</span><em>17.—</em></div>
+        <div class="dish"><span>Diavola (spicy salami)</span><em>21.—</em></div>
+        <div class="dish"><span>Quattro Formaggi</span><em>22.—</em></div>
+        <div class="dish"><span>Pizza Nonna Lucia (artichokes, olives, anchovies)</span><em>23.50</em></div>
+      </div>
+      <div class="menu-cat">
+        <h3>🍝 Pasta</h3>
+        <div class="dish"><span>Spaghetti alle vongole</span><em>26.—</em></div>
+        <div class="dish"><span>Tagliatelle al ragù (3h slow-cooked)</span><em>24.50</em></div>
+        <div class="dish"><span>Ravioli ricotta e spinaci</span><em>23.—</em></div>
+      </div>
+      <div class="menu-cat">
+        <h3>🍰 Dolci</h3>
+        <div class="dish"><span>Tiramisù della casa</span><em>10.50</em></div>
+        <div class="dish"><span>Panna cotta, berry coulis</span><em>9.50</em></div>
+        <div class="dish"><span>Affogato al caffè</span><em>8.—</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SPECIALS ══════════════ -->
+  <section id="specials" class="section section-alt">
+    <h2>This week</h2>
+    <div class="specials">
+      <div class="special">
+        <span class="special-tag">Mon–Fri</span>
+        <h3>🍝 Pranzo Lunch Deal</h3>
+        <p>Any pasta + espresso for <strong>19.90</strong>, 11:30–14:00.</p>
+      </div>
+      <div class="special">
+        <span class="special-tag">Thursday</span>
+        <h3>🍷 Vino &amp; Pizza Night</h3>
+        <p>Every Thursday from 18:00: any pizza + a glass of house Chianti for <strong>25.—</strong>.</p>
+      </div>
+      <div class="special">
+        <span class="special-tag">New</span>
+        <h3>👨‍🍳 Pizza Workshop</h3>
+        <p>First Saturday of the month, 15:00. Learn to stretch dough like a pizzaiolo. <strong>65.—</strong> incl. dinner. Max 10 people.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ VISIT ══════════════ -->
+  <section id="visit" class="section">
+    <h2>Visit us</h2>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>🕐 Opening hours</h3>
+        <p>Tue–Fri: 11:30–14:00 &amp; 18:00–23:00<br>
+           Sat: 18:00–24:00<br>
+           Sun: 12:00–22:00<br>
+           <strong>Monday closed</strong> (Nonna rests!)</p>
+      </div>
+      <div class="visit-card">
+        <h3>📍 Find us</h3>
+        <p>Via Roma 12, Old Town<br>
+           5 min from the main square<br>
+           Tram 4 &amp; 7, stop "Teatro"</p>
+      </div>
+      <div class="visit-card">
+        <h3>📞 Reservations</h3>
+        <p>Call <strong>044 555 12 34</strong><br>
+           or email <strong>ciao@bellanapoli.example</strong><br>
+           Groups of 8+ : please call ahead.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🍕 Bella Napoli — Trattoria &amp; Pizzeria · Via Roma 12 · A demo website for the LLM integration exercise.</p>
+  </footer>
+
+  <!-- ══════════════ CHAT WIDGET ══════════════
+       The bot's identity is configured in js/chat.js (BOT object) -->
+  <button id="chat-toggle" aria-label="Open chat">💬</button>
+
+  <div id="chat-panel" class="hidden" role="dialog" aria-label="Website assistant">
+    <div class="chat-header">
+      <div class="chat-avatar" id="bot-avatar">💬</div>
+      <div>
+        <strong id="bot-name">Assistant</strong>
+        <small id="bot-tagline">not configured yet</small>
+      </div>
+      <button id="chat-close" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chat-messages"></div>
+    <form id="chat-form">
+      <input id="chat-input" type="text" autocomplete="off" placeholder="Ask me anything…" maxlength="500" />
+      <button type="submit" id="chat-send">➤</button>
+    </form>
+  </div>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>
